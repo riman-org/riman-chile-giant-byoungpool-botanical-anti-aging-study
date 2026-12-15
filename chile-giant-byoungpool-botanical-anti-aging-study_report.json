@@ -864,5 +864,9 @@
       ],
       "conclusion": "L'évaluation de Giant BYoungPool™ au Chili démontre des performances fondamentales solides du produit, en particulier en termes de capacités d'hydratation et d'apaisement, répondant directement aux besoins dermatologiques de la région caractérisés par des UV élevés et un climat sec. Cependant, le succès commercial est actuellement entravé par un déficit important de confiance concernant l'efficacité botanique par rapport aux normes établies du rétinol, aggravé par des obstacles logistiques tels que la disponibilité locale limitée et la sensibilité au prix. Le NPS négatif (-18,0) souligne l'urgence d'interventions stratégiques. Les efforts futurs doivent se concentrer sur l'amélioration de la texture sensorielle pour les microclimats arides, l'exploitation des soutiens cliniques pour valider les revendications de brevet et l'établissement de réseaux de distribution locaux robustes pour convertir l'intention élevée en part de marché durable."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
